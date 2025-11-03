@@ -55,7 +55,7 @@ export const Card = () => {
         return         <form style={{backgroundColor:'yellow',width: '400px',display:'flex',flexDirection:'column',gap:'10px', height: '400px'}}>
             <div style={{display:'flex',flexDirection:'column'}}>
                 <label htmlFor='cardname'>CARDHOLDER NAME</label>
-                <input type="text" name="cardname" id="cardname" onChange={(e) => setName(e.target.value)}></input>
+                <input type="text" name="cardname" id="cardname" onChange={(e) => setName(e.target.value.toUpperCase())}></input>
             </div>
             <div style={{display:'flex',flexDirection:'column'}}>
                 <label htmlFor='cardNumber'>CARD NUMBER</label>
